@@ -1,0 +1,26 @@
+{
+  "notebook": "2_Supply_Adaptation",
+  "model": "Bass Model: Product Lifecycle",
+  "application": "SKU Growth & Portfolio Management",
+  "skus": 3,
+  "observations": 84,
+  "date_range": "2018-01-01 to 2024-12-01",
+  "source": "Simulaci\u00f3n calibrada con ciclos de vida reales de productos Alicorp",
+  "status": "valid",
+  "outputs": [
+    "data/bass_parameters_sku.csv",
+    "data/bass_forecast_supply_24m.csv",
+    "data/supply_eda.png",
+    "data/supply_dashboard.png"
+  ],
+  "key_findings": {
+    "sku1_status": "Madurez (Demanda estable)",
+    "sku2_status": "Crecimiento (Demanda acelerando)",
+    "sku3_status": "Introducci\u00f3n (Demanda despegando)",
+    "sku1_p": 0.00018,
+    "sku2_p": 1e-06,
+    "sku3_p": 0.0,
+    "portfolio_recommendation": "Cash cow (Entera) financia growth (Deslac + Prote\u00edna)"
+  },
+  "next_model": "Heat Diffusion (Adopci\u00f3n espacial en ciudades)"
+}

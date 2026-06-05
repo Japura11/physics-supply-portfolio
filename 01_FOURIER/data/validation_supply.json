@@ -1,0 +1,28 @@
+{
+  "notebook": "2_Supply_Adaptation",
+  "model": "Fourier Transform & STL",
+  "application": "Demand Forecasting \u2014 Alicorp SKUs",
+  "observations": 84,
+  "skus": 8,
+  "date_range": "2018-01-01 to 2024-12-01",
+  "source": "Simulaci\u00f3n calibrada + BCRP variables",
+  "status": "valid",
+  "outputs": [
+    "data/supply_fft_by_sku.csv",
+    "data/supply_stl_Aceite_Primor.csv",
+    "data/supply_eda.png",
+    "data/supply_dashboard.png",
+    "data/supply_demand_normalized.csv",
+    "data/supply_sku_correlation.csv",
+    "data/supply_bcrp_variables.csv"
+  ],
+  "key_findings": {
+    "main_sku": "Aceite_Primor",
+    "seasonal_strength_percent": "94.0%",
+    "trend_strength_percent": "1.4%",
+    "top_cycle_months": 12.0,
+    "correlation_tc": -0.024752043545323264,
+    "recommendation": "ARIMAX con ciclos estacionales + variables BCRP"
+  },
+  "next_model": "Pendulum Oscillator (SKUs acoplados)"
+}

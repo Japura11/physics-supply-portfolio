@@ -1,0 +1,26 @@
+{
+  "notebook": "1_Finance_Concept",
+  "model": "Heat Diffusion: Spatial Shock Propagation",
+  "dataset": "BCRP Interest Rate Shock + Spatial Network",
+  "cities": 5,
+  "observations": 36,
+  "date_range": "2022-01-01 to 2024-12-01",
+  "source": "Simulaci\u00f3n calibrada con ecuaci\u00f3n de difusi\u00f3n + datos INEI 2018-2024",
+  "status": "valid",
+  "outputs": [
+    "data/diffusion_shock_propagation.csv",
+    "data/diffusion_analysis.csv",
+    "data/finance_eda.png",
+    "data/finance_dashboard.png"
+  ],
+  "key_findings": {
+    "shock_magnitude_%": 2.0,
+    "diffusion_coefficient_D": 50,
+    "lambda_stability": 0.0008,
+    "max_distance_km": 1000,
+    "time_to_furthest_city_months": 2.0,
+    "max_shock_arequipa_%": 0.14081403347198784,
+    "interpretation": "Shock de tasa BCRP se propaga lentamente a provincias (>12 meses)"
+  },
+  "framework_status": "COMPLETE: All 5 models delivered"
+}

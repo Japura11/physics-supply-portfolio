@@ -1,0 +1,32 @@
+{
+  "notebook": "1_Finance_Concept",
+  "model": "Pendulum Oscillator & Coupled Modes",
+  "dataset": "INEI \u2014 \u00cdndices Econ\u00f3micos Peruanos",
+  "indices": [
+    "IPI",
+    "IAS",
+    "IMAM",
+    "IVMR",
+    "IR"
+  ],
+  "observations": 83,
+  "date_range": "2018-02-01 to 2024-12-01",
+  "source": "Simulaci\u00f3n calibrada con estad\u00edsticos INEI 2018-2024",
+  "status": "valid",
+  "outputs": [
+    "data/pca_summary.csv",
+    "data/pca_loadings.csv",
+    "data/pca_factor_scores.csv",
+    "data/finance_eda.png",
+    "data/finance_dashboard.png"
+  ],
+  "key_findings": {
+    "n_indices": 5,
+    "n_modes_80percent": 4,
+    "dimensionality_reduction": "20%",
+    "pc1_variance_percent": 36.7,
+    "pc1_interpretation": "Ciclo econ\u00f3mico com\u00fan",
+    "recommendation": "Modelar modos independientemente + reconstruir"
+  },
+  "next_model": "Hooke Law (Elasticidad precio-demanda din\u00e1mica)"
+}

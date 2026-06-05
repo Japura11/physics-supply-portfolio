@@ -1,0 +1,35 @@
+{
+  "notebook": "2_Supply_Adaptation",
+  "model": "Heat Diffusion: Supply Network Propagation",
+  "application": "Regional Demand Forecasting \u2014 Alicorp Promotion",
+  "cities": 5,
+  "observations": 24,
+  "date_range": "2024-01-01 to 2025-12-01",
+  "source": "Simulaci\u00f3n ecuaci\u00f3n de difusi\u00f3n + infraestructura de supply chain",
+  "status": "valid",
+  "outputs": [
+    "data/supply_propagated_demand.csv",
+    "data/supply_impact_analysis.csv",
+    "data/supply_eda.png",
+    "data/supply_dashboard.png"
+  ],
+  "key_findings": {
+    "promotion_magnitude_%": 40,
+    "epicenter_city": "Lima",
+    "diffusion_coefficient_D": 40,
+    "time_to_arequipa_months": 13,
+    "max_impact_arequipa_%": 4.510660026354936,
+    "interpretation": "Promoci\u00f3n en Lima se propaga lentamente (6-12 meses) a provincias"
+  },
+  "framework_completion": {
+    "total_models": 5,
+    "completed": "\u2713 ALL MODELS DELIVERED",
+    "models": [
+      "01_FOURIER",
+      "02_PENDULUM",
+      "03_HOOKE",
+      "04_BASS",
+      "05_HEAT_DIFFUSION"
+    ]
+  }
+}

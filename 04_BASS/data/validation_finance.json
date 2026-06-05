@@ -1,0 +1,29 @@
+{
+  "notebook": "1_Finance_Concept",
+  "model": "Bass Model: S-Curve Adoption",
+  "dataset": "Adopci\u00f3n de Servicios Financieros Peruanos",
+  "products": 3,
+  "observations": 120,
+  "date_range": "2015-01-01 to 2024-12-01",
+  "source": "Simulaci\u00f3n calibrada con ciclo de adopci\u00f3n real 2015-2024",
+  "status": "valid",
+  "outputs": [
+    "data/bass_parameters.csv",
+    "data/bass_forecast_24m.csv",
+    "data/finance_eda.png",
+    "data/finance_dashboard.png"
+  ],
+  "key_findings": {
+    "billetera_status": "Madurez relativa (mayor antig\u00fcedad en mercado)",
+    "trading_status": "Crecimiento",
+    "crowdfunding_status": "Introducci\u00f3n",
+    "billetera_penetracion_%": 18.1,
+    "trading_penetracion_%": 16.0,
+    "crowdfunding_penetracion_%": 7.9,
+    "billetera_p": 0.005,
+    "billetera_q": 0.35,
+    "billetera_M": 630000,
+    "billetera_peak_month": 143
+  },
+  "next_model": "Heat Diffusion (Adopci\u00f3n espacial en diferentes ciudades)"
+}

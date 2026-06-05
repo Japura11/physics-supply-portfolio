@@ -1,0 +1,24 @@
+{
+  "notebook": "1_Finance_Concept",
+  "model": "Hooke Law: Elasticity & Dynamic Price Response",
+  "dataset": "INEI Variables + BVL Retornos",
+  "observations": 84,
+  "date_range": "2018-01-01 to 2024-12-01",
+  "source": "Simulaci\u00f3n calibrada con INEI 2018-2024",
+  "status": "valid",
+  "outputs": [
+    "data/elasticity_estimates.csv",
+    "data/shock_trajectory.csv",
+    "data/finance_eda.png",
+    "data/finance_dashboard.png"
+  ],
+  "key_findings": {
+    "elasticity_tasa": -7.7296,
+    "elasticity_inflacion": 33.3549,
+    "elasticity_pbi": -14.4477,
+    "ar_coefficient": 0.615,
+    "tau_meses": 2.6,
+    "interpretation": "Retornos responden a tasas (negativo) y PBI (positivo) con lag temporal"
+  },
+  "next_model": "Hooke Law en Supply Chain (Elasticidad precio-demanda)"
+}

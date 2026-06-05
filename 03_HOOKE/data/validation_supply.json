@@ -1,0 +1,31 @@
+{
+  "notebook": "2_Supply_Adaptation",
+  "model": "Hooke Law: Price Elasticity & Dynamic Demand",
+  "application": "Demand Forecasting with Price Shocks \u2014 Alicorp",
+  "skus": 8,
+  "observations": 84,
+  "date_range": "2018-01-01 to 2024-12-01",
+  "source": "Simulaci\u00f3n calibrada con INEI 2018-2024",
+  "status": "valid",
+  "outputs": [
+    "data/elasticity_by_sku.csv",
+    "data/shock_scenario_aceite.csv",
+    "data/supply_eda.png",
+    "data/supply_dashboard.png"
+  ],
+  "key_findings": {
+    "elasticity_range": [
+      33.0,
+      1264.0
+    ],
+    "tau_range_meses": [
+      2.5,
+      5.9
+    ],
+    "most_elastic_sku": "Cafe_Nescafe",
+    "fastest_adjustment_sku": "Cafe_Nescafe",
+    "shock_scenario_impact": 142.0,
+    "interpretation": "Demanda responde a precios con elasticidad y lag temporal variables por SKU"
+  },
+  "next_model": "Bass Model (Adopci\u00f3n S-curve para nuevos SKUs)"
+}

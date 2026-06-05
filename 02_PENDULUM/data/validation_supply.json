@@ -1,0 +1,32 @@
+{
+  "notebook": "2_Supply_Adaptation",
+  "model": "Pendulum Oscillator & Coupled Modes",
+  "application": "Demand Forecasting \u2014 Alicorp SKUs",
+  "skus": 8,
+  "observations": 84,
+  "date_range": "2018-01-01 to 2024-12-01",
+  "source": "Simulaci\u00f3n calibrada con INEI 2018-2024",
+  "exogenous_data": [
+    "IPC_Lima",
+    "IPC_Alimentos"
+  ],
+  "status": "valid",
+  "outputs": [
+    "data/pca_summary.csv",
+    "data/pca_loadings.csv",
+    "data/pca_factor_scores.csv",
+    "data/supply_inei_variables.csv",
+    "data/supply_eda.png",
+    "data/supply_dashboard.png"
+  ],
+  "key_findings": {
+    "n_skus": 8,
+    "n_modes_80percent": 4,
+    "dimensionality_reduction": "50%",
+    "pc1_variance_percent": 56.2,
+    "pc1_interpretation": "Ciclo econ\u00f3mico com\u00fan",
+    "pc1_correlation_ipc_alimentos": 0.25,
+    "recommendation": "Modelar modos con ARIMAX (usando INEI) + reconstruir SKUs"
+  },
+  "next_model": "Hooke Law (Elasticidad din\u00e1mica de modos a INEI)"
+}

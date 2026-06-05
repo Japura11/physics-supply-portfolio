@@ -1,0 +1,21 @@
+{
+  "notebook": "1_Finance_Concept",
+  "model": "Fourier Transform & STL",
+  "dataset": "BVL (Bolsa de Valores de Lima)",
+  "observations": 2833,
+  "date_range": "2015-01-02 to 2026-06-03",
+  "source": "Yahoo Finance \u2014 BVL (datos reales)",
+  "status": "valid",
+  "outputs": [
+    "data/finance_fft_top10.csv",
+    "data/finance_stl_decomp.csv",
+    "data/finance_eda.png",
+    "data/finance_dashboard.png"
+  ],
+  "key_findings": {
+    "annual_cycle_power": "0.00%",
+    "seasonal_strength": "3.7%",
+    "trend_strength": "68.4%",
+    "top_period_days": 2.4081632653061225
+  }
+}
