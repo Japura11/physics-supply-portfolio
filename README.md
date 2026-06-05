@@ -25,16 +25,22 @@ Adaptation* (la aplicación directa a cadena de suministro).
 
 ## Ver los notebooks (renderizado)
 
-GitHub a veces falla al renderizar `.ipynb` con outputs grandes. Usa estos links de
-**nbviewer** (incluyen `?flush_cache=true` para forzar la versión más reciente):
+GitHub puede fallar al renderizar `.ipynb` con outputs grandes. Por eso el repo publica
+versiones **HTML estáticas** (gráficos embebidos) vía **GitHub Pages** — sin depender de
+servicios externos ni rate limits:
+
+### 👉 [japura11.github.io/physics-supply-portfolio](https://japura11.github.io/physics-supply-portfolio/)
 
 | Modelo | Finance Concept | Supply Adaptation |
 |--------|-----------------|-------------------|
-| 01 · Fourier | [nbviewer](https://nbviewer.org/github/Japura11/physics-supply-portfolio/blob/main/01_FOURIER/01_FOURIER_1_Finance_Concept.ipynb?flush_cache=true) | [nbviewer](https://nbviewer.org/github/Japura11/physics-supply-portfolio/blob/main/01_FOURIER/01_FOURIER_2_Supply_Adaptation.ipynb?flush_cache=true) |
-| 02 · Péndulo | [nbviewer](https://nbviewer.org/github/Japura11/physics-supply-portfolio/blob/main/02_PENDULUM/02_PENDULUM_1_Finance_Concept.ipynb?flush_cache=true) | [nbviewer](https://nbviewer.org/github/Japura11/physics-supply-portfolio/blob/main/02_PENDULUM/02_PENDULUM_2_Supply_Adaptation.ipynb?flush_cache=true) |
-| 03 · Hooke | [nbviewer](https://nbviewer.org/github/Japura11/physics-supply-portfolio/blob/main/03_HOOKE/03_HOOKE_1_Finance_Concept.ipynb?flush_cache=true) | [nbviewer](https://nbviewer.org/github/Japura11/physics-supply-portfolio/blob/main/03_HOOKE/03_HOOKE_2_Supply_Adaptation.ipynb?flush_cache=true) |
-| 04 · Bass | [nbviewer](https://nbviewer.org/github/Japura11/physics-supply-portfolio/blob/main/04_BASS/04_BASS_1_Finance_Concept.ipynb?flush_cache=true) | [nbviewer](https://nbviewer.org/github/Japura11/physics-supply-portfolio/blob/main/04_BASS/04_BASS_2_Supply_Adaptation.ipynb?flush_cache=true) |
-| 05 · Heat Diffusion | [nbviewer](https://nbviewer.org/github/Japura11/physics-supply-portfolio/blob/main/05_HEAT_DIFFUSION/05_HEAT_DIFFUSION_1_Finance_Concept.ipynb?flush_cache=true) | [nbviewer](https://nbviewer.org/github/Japura11/physics-supply-portfolio/blob/main/05_HEAT_DIFFUSION/05_HEAT_DIFFUSION_2_Supply_Adaptation.ipynb?flush_cache=true) |
+| 01 · Fourier | [ver](https://japura11.github.io/physics-supply-portfolio/01_FOURIER_1_Finance_Concept.html) | [ver](https://japura11.github.io/physics-supply-portfolio/01_FOURIER_2_Supply_Adaptation.html) |
+| 02 · Péndulo | [ver](https://japura11.github.io/physics-supply-portfolio/02_PENDULUM_1_Finance_Concept.html) | [ver](https://japura11.github.io/physics-supply-portfolio/02_PENDULUM_2_Supply_Adaptation.html) |
+| 03 · Hooke | [ver](https://japura11.github.io/physics-supply-portfolio/03_HOOKE_1_Finance_Concept.html) | [ver](https://japura11.github.io/physics-supply-portfolio/03_HOOKE_2_Supply_Adaptation.html) |
+| 04 · Bass | [ver](https://japura11.github.io/physics-supply-portfolio/04_BASS_1_Finance_Concept.html) | [ver](https://japura11.github.io/physics-supply-portfolio/04_BASS_2_Supply_Adaptation.html) |
+| 05 · Heat Diffusion | [ver](https://japura11.github.io/physics-supply-portfolio/05_HEAT_DIFFUSION_1_Finance_Concept.html) | [ver](https://japura11.github.io/physics-supply-portfolio/05_HEAT_DIFFUSION_2_Supply_Adaptation.html) |
+
+> Los HTML viven en `docs/` y se regeneran con
+> `jupyter nbconvert --to html --embed-images --output-dir docs <notebooks>`.
 
 ---
 

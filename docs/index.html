@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physics-Supply Portfolio · Richard Alburquerque</title>
+<style>
+  :root { --blue:#2563EB; --ink:#1e293b; --muted:#64748b; --line:#e2e8f0; --bg:#f8fafc; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+         margin:0; color:var(--ink); background:var(--bg); line-height:1.55; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 40px 20px 80px; }
+  h1 { font-size: 2rem; margin:0 0 .25rem; }
+  .sub { color:var(--muted); margin:0 0 2rem; }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px;
+          padding:18px 22px; margin:0 0 16px; }
+  .card h2 { margin:0 0 4px; font-size:1.15rem; }
+  .card p { margin:0 0 12px; color:var(--muted); font-size:.95rem; }
+  .links a { display:inline-block; padding:6px 14px; margin:0 8px 0 0;
+             border:1px solid var(--blue); border-radius:8px; font-size:.9rem; }
+  .links a:hover { background:var(--blue); color:#fff; text-decoration:none; }
+  footer { color:var(--muted); font-size:.85rem; margin-top:36px; text-align:center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Physics-Supply Portfolio</h1>
+  <p class="sub">5 modelos de física clásica aplicados a Finanzas y Supply Chain ·
+     datos peruanos (BCRP, INEI, BVL, Alicorp) ·
+     <a href="https://github.com/Japura11/physics-supply-portfolio">ver código en GitHub</a></p>
+
+  <div class="card">
+    <h2>01 · Fourier — Análisis espectral</h2>
+    <p>FFT + STL para detectar ciclos y estacionalidades de demanda.</p>
+    <div class="links">
+      <a href="01_FOURIER_1_Finance_Concept.html">Finance Concept</a>
+      <a href="01_FOURIER_2_Supply_Adaptation.html">Supply Adaptation</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>02 · Péndulo — Osciladores acoplados</h2>
+    <p>Oscilaciones y acoplamientos entre SKUs/factores (vía PCA).</p>
+    <div class="links">
+      <a href="02_PENDULUM_1_Finance_Concept.html">Finance Concept</a>
+      <a href="02_PENDULUM_2_Supply_Adaptation.html">Supply Adaptation</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>03 · Hooke — Elasticidad y respuesta dinámica</h2>
+    <p>Elasticidad precio–demanda y velocidad de ajuste a shocks (SARIMAX).</p>
+    <div class="links">
+      <a href="03_HOOKE_1_Finance_Concept.html">Finance Concept</a>
+      <a href="03_HOOKE_2_Supply_Adaptation.html">Supply Adaptation</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>04 · Bass — Curva S de adopción</h2>
+    <p>Ciclo de vida de nuevos productos/SKUs y forecast de adopción.</p>
+    <div class="links">
+      <a href="04_BASS_1_Finance_Concept.html">Finance Concept</a>
+      <a href="04_BASS_2_Supply_Adaptation.html">Supply Adaptation</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>05 · Heat Diffusion — Propagación espacial</h2>
+    <p>Cómo un shock o promoción se propaga entre ciudades en el tiempo.</p>
+    <div class="links">
+      <a href="05_HEAT_DIFFUSION_1_Finance_Concept.html">Finance Concept</a>
+      <a href="05_HEAT_DIFFUSION_2_Supply_Adaptation.html">Supply Adaptation</a>
+    </div>
+  </div>
+
+  <footer>Richard Alburquerque Cruz · @Japura11 · notebooks reproducibles (seed=42)</footer>
+</div>
+</body>
+</html>
